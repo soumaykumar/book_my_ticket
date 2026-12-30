@@ -38,20 +38,49 @@ The application follows a frontend and backend architecture:
 ```text
 Book-My-Ticket/
 │
-├── frontend/
+├── client/
 │   ├── public/
 │   ├── src/
+│   │   ├── assets/
+│   │   │   └── img/
+│   │   │       └── logo.svg
+│   │   ├── components/
+│   │   │   ├── Auth/
+│   │   │   ├── Footer/
+│   │   │   ├── Movies/
+│   │   │   ├── Navbar/
+│   │   │   ├── Slider/
+│   │   │   ├── bookings/
+│   │   │   └── bookticket/
+│   │   ├── App.css
+│   │   ├── App.js
+│   │   ├── index.css
+│   │   └── index.js
+│   ├── .gitignore
+│   ├── package-lock.json
 │   └── package.json
 │
-├── backend/
-│   ├── routes/
-│   ├── controllers/
-│   ├── models/
-│   ├── middleware/
+├── server/
+│   ├── api/
+│   │   ├── controllers/
+│   │   │   ├── ticket.js
+│   │   │   └── user.js
+│   │   └── routes/
+│   │       ├── ticket.js
+│   │       └── users.js
+│   ├── db/
+│   │   ├── models/
+│   │   │   ├── ticket-schema.js
+│   │   │   └── user-schema.js
+│   │   ├── repository/
+│   │   │   └── ticket-operations.js
+│   │   └── connection.js
+│   ├── .gitignore
+│   ├── app.js
+│   ├── package-lock.json
 │   └── package.json
 │
 └── README.md
-```
 
 ---
 
