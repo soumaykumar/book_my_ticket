@@ -4,9 +4,6 @@
 
 A full-stack movie ticket booking application built using the **MERN Stack**, allowing users to register, log in, book movie tickets and manage their booking history through a responsive interface.
 
-**🌐 Live Demo:** https://book-my-ticket.vercel.app/
-
----
 
 ## ✨ Features
 
@@ -93,23 +90,6 @@ npm start
 ```
 
 The frontend and backend can now run locally with the appropriate API configuration.
-
----
-
-## 🚀 Live Application
-
-Explore the deployed application:
-
-**[Book My Ticket – Visit Website](https://book-my-ticket.vercel.app/)**
-
----
-
-## 👨‍💻 Developer
-
-**Soumay Kumar**
-
-- GitHub: [@soumaykumar](https://github.com/soumaykumar)
-- LinkedIn: [soumaykumar248](https://www.linkedin.com/in/soumaykumar248/)
 
 ---
 
