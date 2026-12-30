@@ -77,21 +77,6 @@ Ensure the frontend is configured to communicate with the running backend server
 npm start
 ```
 
-## 🔗 Backend Integration
-
-The frontend integrates with the Node.js and Express.js backend for user authentication, ticket booking and booking history management.
-
-## 🌐 Live Application
-
-[Book My Ticket – Visit Website](https://book-my-ticket.vercel.app/)
-
-## 👨‍💻 Developer
-
-**Soumay Kumar**
-
-- [GitHub](https://github.com/soumaykumar)
-- [LinkedIn](https://www.linkedin.com/in/soumaykumar248/)
-
 ---
 
 <p align="center">
