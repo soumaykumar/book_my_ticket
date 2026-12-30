@@ -1,127 +1,99 @@
-# 🎬 Book My Ticket
+# Book My Ticket – Client
 
-### Movie Ticket Booking Application
+### Movie Ticket Booking Frontend
 
-A full-stack movie ticket booking application built using the **MERN Stack**, allowing users to register, log in, book movie tickets and manage their booking history through a responsive interface.
+The frontend of **Book My Ticket**, built with React.js to provide a user-friendly interface for browsing movies, booking tickets and managing bookings.
 
+## 🛠️ Technology Stack
+
+- React.js
+- JavaScript
+- HTML5 & CSS3
+- Bootstrap
+- REST API Integration
 
 ## ✨ Features
 
-- **User Authentication:** Secure registration and login with JWT authentication.
-- **Movie Ticket Booking:** Book movie tickets through an intuitive interface.
-- **Unique Ticket ID:** Automatic generation of a unique ticket ID for bookings.
-- **Booking History:** View previously booked tickets.
-- **Responsive Design:** User-friendly interface across different screen sizes.
-- **User Management:** Dedicated user authentication and account functionality.
-
----
-
-## 🛠️ Tech Stack
-
-| Technology | Purpose |
-|---|---|
-| React.js | Frontend Development |
-| Node.js | Backend Runtime |
-| Express.js | Backend Framework |
-| MongoDB | Database |
-| Bootstrap | UI Styling |
-| JWT | Authentication |
-| Git & GitHub | Version Control |
-| Vercel / Render | Deployment |
-
----
+- User registration and login
+- Movie browsing interface
+- Interactive movie slider
+- Ticket booking interface
+- Booking history
+- Navigation and reusable UI components
+- Responsive user interface
 
 ## 📁 Project Structure
 
-The application follows a frontend and backend architecture:
-
 ```text
-Book-My-Ticket/
+client/
 │
-├── client/
-│   ├── public/
-│   ├── src/
-│   │   ├── assets/
-│   │   │   └── img/
-│   │   │       └── logo.svg
-│   │   ├── components/
-│   │   │   ├── Auth/
-│   │   │   ├── Footer/
-│   │   │   ├── Movies/
-│   │   │   ├── Navbar/
-│   │   │   ├── Slider/
-│   │   │   ├── bookings/
-│   │   │   └── bookticket/
-│   │   ├── App.css
-│   │   ├── App.js
-│   │   ├── index.css
-│   │   └── index.js
-│   ├── .gitignore
-│   ├── package-lock.json
-│   └── package.json
+├── public/
 │
-├── server/
-│   ├── api/
-│   │   ├── controllers/
-│   │   │   ├── ticket.js
-│   │   │   └── user.js
-│   │   └── routes/
-│   │       ├── ticket.js
-│   │       └── users.js
-│   ├── db/
-│   │   ├── models/
-│   │   │   ├── ticket-schema.js
-│   │   │   └── user-schema.js
-│   │   ├── repository/
-│   │   │   └── ticket-operations.js
-│   │   └── connection.js
-│   ├── .gitignore
-│   ├── app.js
-│   ├── package-lock.json
-│   └── package.json
+├── src/
+│   ├── assets/
+│   │   └── img/
+│   │       └── logo.svg
+│   │
+│   ├── components/
+│   │   ├── Auth/
+│   │   ├── Footer/
+│   │   ├── Movies/
+│   │   ├── Navbar/
+│   │   ├── Slider/
+│   │   ├── bookings/
+│   │   └── bookticket/
+│   │
+│   ├── App.css
+│   ├── App.js
+│   ├── index.css
+│   └── index.js
 │
-└── README.md
-
----
+├── .gitignore
+├── README.md
+└── package.json
+```
 
 ## ⚙️ Installation & Setup
 
-### 1. Clone the Repository
+**1. Navigate to the client directory**
 
 ```bash
-git clone <repository-url>
-cd Book-My-Ticket
+cd client
 ```
 
-### 2. Setup Backend
+**2. Install dependencies**
 
 ```bash
-cd backend
 npm install
 ```
 
-Configure the required environment variables for MongoDB connection, JWT authentication and server configuration.
+**3. Configure the backend API URL**
 
-Start the backend:
+Ensure the frontend is configured to communicate with the running backend server.
+
+**4. Start the development server**
 
 ```bash
 npm start
 ```
 
-### 3. Setup Frontend
+## 🔗 Backend Integration
 
-Open another terminal:
+The frontend integrates with the Node.js and Express.js backend for user authentication, ticket booking and booking history management.
 
-```bash
-cd frontend
-npm install
-npm start
-```
+## 🌐 Live Application
 
-The frontend and backend can now run locally with the appropriate API configuration.
+[Book My Ticket – Visit Website](https://book-my-ticket.vercel.app/)
+
+## 👨‍💻 Developer
+
+**Soumay Kumar**
+
+- [GitHub](https://github.com/soumaykumar)
+- [LinkedIn](https://www.linkedin.com/in/soumaykumar248/)
 
 ---
 
 <p align="center">
-  <b>Book your movie. Enjoy the experience! 🎬</b>
+  <b>Book My Ticket | Frontend Application 🎬</b>
 </p>
