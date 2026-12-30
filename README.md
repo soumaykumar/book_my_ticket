@@ -94,12 +94,6 @@ The frontend communicates with the backend to handle authentication, ticket book
 
 ---
 
-## 👨‍💻 Developer
-
-**Soumay Kumar**
-
-- GitHub: [@soumaykumar](https://github.com/soumaykumar)
-- LinkedIn: [soumaykumar248](https://www.linkedin.com/in/soumaykumar248/)
 
 ---
 
